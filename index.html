@@ -194,7 +194,7 @@
             </p>
             <a
               class="button primary"
-              href="https://github.com/pnoch/deobai-releases/releases/download/v3.2.136/deObAI_3.2.136_amd64.AppImage"
+              href="https://github.com/pnoch/deobai-releases/releases/download/v3.2.137/deObAI_3.2.137_amd64.AppImage"
               rel="noopener"
               >Download AppImage</a
             >
@@ -209,7 +209,7 @@
             </p>
             <a
               class="button secondary"
-              href="https://github.com/pnoch/deobai-releases/releases/download/v3.2.136/deObAI_3.2.136_amd64.deb"
+              href="https://github.com/pnoch/deobai-releases/releases/download/v3.2.137/deObAI_3.2.137_amd64.deb"
               rel="noopener"
               >Download .deb</a
             >
@@ -224,7 +224,7 @@
             </p>
             <a
               class="button secondary"
-              href="https://github.com/pnoch/deobai-releases/releases/download/v3.2.136/deObAI-3.2.136-1.x86_64.rpm"
+              href="https://github.com/pnoch/deobai-releases/releases/download/v3.2.137/deObAI-3.2.137-1.x86_64.rpm"
               rel="noopener"
               >Download .rpm</a
             >
@@ -240,7 +240,7 @@
             </p>
             <a
               class="button secondary"
-              href="https://github.com/pnoch/deobai-releases/releases/download/v3.2.136/deobai-3.2.136.tgz"
+              href="https://github.com/pnoch/deobai-releases/releases/download/v3.2.137/deobai-3.2.137.tgz"
               rel="noopener"
               >Download CLI</a
             >
@@ -249,21 +249,21 @@
         </div>
         <details class="download-checksums">
           <summary>SHA-256 checksums</summary>
-          <pre>985e4996fd5b4cae0df9b90a30576463d613be5da0d70c6de5fb5dd1f10f4df1  deObAI_3.2.136_amd64.AppImage
-2cbfac826b86bbcab1a36a2d27ac8364e9b193f93d4075710195534f64ed4af2  deObAI_3.2.136_amd64.deb
-dfe64a787d3312a71df8914e3da9e34b4b5a816b91e88ba2f5a612cc15ffd40f  deObAI-3.2.136-1.x86_64.rpm
-f0f9ea0d80a41c5f650d0d6a4dda0b97907c544588b9fc227ae3e60a48005f3c  deobai-3.2.136.tgz</pre>
+          <pre>3a4180c6c801d1e775a272dbf57b14c09db50b0649b182b51317d4f7095ddb4b  deObAI_3.2.137_amd64.AppImage
+433935dfc5eac1b7f0907c57cd7ffa2ec2ce311b7c32941f74e97d881c314394  deObAI_3.2.137_amd64.deb
+fb65e401c99e86f284172f554424795722f3ccd710f292762f37a5f3c78147fc  deObAI-3.2.137-1.x86_64.rpm
+599af60d1ccbf5da7dec2721f6bf4486734eb555e42d41793516f19e5e28dd07  deobai-3.2.137.tgz</pre>
             <p><strong>Fedora / openSUSE</strong></p>
-            <pre>sudo dnf install ./deObAI-3.2.136-1.x86_64.rpm</pre>
+            <pre>sudo dnf install ./deObAI-3.2.137-1.x86_64.rpm</pre>
             <p><strong>Verify the download</strong></p>
             <pre>
-curl -LO https://github.com/pnoch/deobai-releases/releases/download/v3.2.136/SHA256SUMS
-curl -LO https://github.com/pnoch/deobai-releases/releases/download/v3.2.136/SHA256SUMS.sigstore.json
+curl -LO https://github.com/pnoch/deobai-releases/releases/download/v3.2.137/SHA256SUMS
+curl -LO https://github.com/pnoch/deobai-releases/releases/download/v3.2.137/SHA256SUMS.sigstore.json
 sha256sum -c --ignore-missing SHA256SUMS
 
 cosign verify-blob \
   --bundle SHA256SUMS.sigstore.json \
-  --certificate-identity 'https://github.com/pnoch/deObAI/.github/workflows/linux-release.yml@refs/tags/v3.2.136' \
+  --certificate-identity 'https://github.com/pnoch/deObAI/.github/workflows/linux-release.yml@refs/tags/v3.2.137' \
   --certificate-oidc-issuer https://token.actions.githubusercontent.com \
   SHA256SUMS</pre
             >
@@ -285,7 +285,7 @@ cosign verify-blob \
         <p class="download-links">
           <a
             class="text-link"
-            href="https://github.com/pnoch/deobai-releases/releases/tag/v3.2.136"
+            href="https://github.com/pnoch/deobai-releases/releases/tag/v3.2.137"
             rel="noopener"
             >Release notes</a
           >
