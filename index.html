@@ -194,7 +194,7 @@
             </p>
             <a
               class="button primary"
-              href="https://github.com/pnoch/deobai-releases/releases/download/v3.6.0/deObAI_3.6.0_amd64.AppImage"
+              href="https://github.com/pnoch/deobai-releases/releases/download/v3.7.0/deObAI_3.7.0_amd64.AppImage"
               rel="noopener"
               >Download AppImage</a
             >
@@ -209,7 +209,7 @@
             </p>
             <a
               class="button secondary"
-              href="https://github.com/pnoch/deobai-releases/releases/download/v3.6.0/deObAI_3.6.0_amd64.deb"
+              href="https://github.com/pnoch/deobai-releases/releases/download/v3.7.0/deObAI_3.7.0_amd64.deb"
               rel="noopener"
               >Download .deb</a
             >
@@ -224,7 +224,7 @@
             </p>
             <a
               class="button secondary"
-              href="https://github.com/pnoch/deobai-releases/releases/download/v3.6.0/deObAI-3.6.0-1.x86_64.rpm"
+              href="https://github.com/pnoch/deobai-releases/releases/download/v3.7.0/deObAI-3.7.0-1.x86_64.rpm"
               rel="noopener"
               >Download .rpm</a
             >
@@ -240,7 +240,7 @@
             </p>
             <a
               class="button secondary"
-              href="https://github.com/pnoch/deobai-releases/releases/download/v3.6.0/deobai-3.6.0.tgz"
+              href="https://github.com/pnoch/deobai-releases/releases/download/v3.7.0/deobai-3.7.0.tgz"
               rel="noopener"
               >Download CLI</a
             >
@@ -249,32 +249,32 @@
         </div>
         <details class="download-checksums">
           <summary>SHA-256 checksums</summary>
-          <pre>b60b48f2ec8fbaa6b1f612ebf699125f55eeb54e56537f559a19a4bef255f583  deObAI_3.6.0_amd64.AppImage
-105d7ad3e56a1563acdb8d1225d4d01d2e521cf1175db0e15d2937b1d42b714f  deObAI_3.6.0_amd64.deb
-f920da556726d6e2d35a87eea567d949dc16eff5d99cd91a2b2b5e10d7d5aa31  deObAI-3.6.0-1.x86_64.rpm
-fcc5af674183d4624d24cdfaf52cfe5b2a3e40cb2f6e46ac9d87d7102a493859  deobai-3.6.0.tgz</pre>
-            <p><strong>Fedora / openSUSE</strong></p>
-            <pre>sudo dnf install ./deObAI-3.6.0-1.x86_64.rpm</pre>
-            <p><strong>Verify the download</strong></p>
-            <pre>
-curl -LO https://github.com/pnoch/deobai-releases/releases/download/v3.6.0/SHA256SUMS
-curl -LO https://github.com/pnoch/deobai-releases/releases/download/v3.6.0/SHA256SUMS.sigstore.json
+          <pre tabindex="0">1b1b45d8f0471a7a0410df7e94d77ba071996a3276e16eb9c81fc39ce9a682da  deObAI_3.7.0_amd64.AppImage
+11d909aa69c5bf50bfa95562595a2167d79bfd3f4d7dd4cb9111246b9535424c  deObAI_3.7.0_amd64.deb
+22a8ff733da2aa329749abd2d41f1eb31cce4e05c5a67f47e36912d93aac3ad9  deObAI-3.7.0-1.x86_64.rpm
+31f9ea5803e358e930e56b205a4dde3edbe73e12564db1f77eadba6a2277162d  deobai-3.7.0.tgz</pre
+          >
+          <p><strong>Fedora / openSUSE</strong></p>
+          <pre tabindex="0">sudo dnf install ./deObAI-3.7.0-1.x86_64.rpm</pre>
+          <p><strong>Verify the download</strong></p>
+          <pre tabindex="0">
+curl -LO https://github.com/pnoch/deobai-releases/releases/download/v3.7.0/SHA256SUMS
+curl -LO https://github.com/pnoch/deobai-releases/releases/download/v3.7.0/SHA256SUMS.sigstore.json
 sha256sum -c --ignore-missing SHA256SUMS
 
 cosign verify-blob \
   --bundle SHA256SUMS.sigstore.json \
-  --certificate-identity 'https://github.com/pnoch/deObAI/.github/workflows/linux-release.yml@refs/tags/v3.6.0' \
+  --certificate-identity 'https://github.com/pnoch/deObAI/.github/workflows/linux-release.yml@refs/tags/v3.7.0' \
   --certificate-oidc-issuer https://token.actions.githubusercontent.com \
   SHA256SUMS</pre
-            >
-            <p class="download-requirements">
-              Requires Linux x86-64 with WebKitGTK 4.1 and GTK 3; the deb and
-              rpm declare those dependencies. Third-party license notices and
-              full license texts are included as
-              <code>THIRD_PARTY_NOTICES.md</code> and
-              <code>THIRD_PARTY_LICENSES.md</code>.
-            </p>
-          </div>
+          >
+          <p class="download-requirements">
+            Requires Linux x86-64 with WebKitGTK 4.1 and GTK 3; the deb and rpm
+            declare those dependencies. Third-party license notices and full
+            license texts are included as
+            <code>THIRD_PARTY_NOTICES.md</code> and
+            <code>THIRD_PARTY_LICENSES.md</code>.
+          </p>
         </details>
         <p class="download-note">
           The binaries are not OS-code-signed. Each release carries a Sigstore
@@ -285,7 +285,7 @@ cosign verify-blob \
         <p class="download-links">
           <a
             class="text-link"
-            href="https://github.com/pnoch/deobai-releases/releases/tag/v3.6.0"
+            href="https://github.com/pnoch/deobai-releases/releases/tag/v3.7.0"
             rel="noopener"
             >Release notes</a
           >

@@ -5,7 +5,7 @@
   --text: #15252b;
   --muted: #52676d;
   --border: #dbe6e5;
-  --accent: #007d73;
+  --accent: #00756b;
   --tint: #e6f4f1;
   --hero: #102a2b;
   --hero-text: #ecfbf7;
@@ -409,7 +409,7 @@ h2 {
   font-weight: 750;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: #007d73;
+  color: var(--accent);
 }
 .download-card h3 {
   margin: 0;
@@ -504,6 +504,11 @@ h2 {
   color: var(--muted);
   font-size: 12px;
   line-height: 1.6;
+}
+.download-checksums pre:focus-visible,
+.download-instructions-body pre:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
 }
 .download-requirements {
   font-size: 12px !important;
